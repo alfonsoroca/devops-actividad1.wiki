@@ -40,7 +40,7 @@ private static class DeleteHandler implements HttpHandler {
 
 			} else {
 
-				String response = "<h1>501 Not implemented</h1>Method not implemented";
+				String response = "<h1>501 Not Implemented</h1>Method not implemented";
 				t.sendResponseHeaders(501, response.length());
 				OutputStream os = t.getResponseBody();
 				os.write(response.getBytes());
