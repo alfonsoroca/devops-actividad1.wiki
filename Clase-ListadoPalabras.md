@@ -23,7 +23,7 @@ Método que cuenta el número de veces que existe la cadena que se le pasa como 
 		return numCoincidencias;
 	}
 ```
-#### Método claer()
+#### Método clear()
 ---
 Método que elimina todo el contenido de ListadoPalabras.
 ```java
