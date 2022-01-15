@@ -1,3 +1,51 @@
 La clase DeleteHandler se encarga de vaciar el objeto de la clase ListadoPalabras y persistirlo en un fichero denominado listado_palabras.dat".
 
 Esta clase se encarga de manejar las peticiones realizadas al servidor mediante el verbo DELETE. La elección de este verbo obedece a que mediante esta clase se eliminan recursos en el servidor.
+
+```java
+private static class DeleteHandler implements HttpHandler {
+
+		ListadoPalabras lp;
+		File fichero;
+
+		public DeleteHandler(ListadoPalabras lp, File fichero) {
+			this.lp = lp;
+			this.fichero = fichero;
+		}
+
+		@Override
+		public void handle(HttpExchange t) throws IOException {
+
+			String requestMethod = t.getRequestMethod();
+
+			if (requestMethod.equalsIgnoreCase("DELETE")) {
+
+				lp.clear();
+
+				try (FileOutputStream fos = new FileOutputStream(fichero);
+						ObjectOutputStream oos = new ObjectOutputStream(fos);) {
+
+					oos.writeObject(lp);
+					System.out.println("Fichero vacidado y guardado");
+
+				} catch (Exception e) {
+					e.printStackTrace();
+				}
+
+				String response = "Contenido del fichero eliminado";
+				t.sendResponseHeaders(200, response.length());
+				OutputStream os = t.getResponseBody();
+				os.write(response.getBytes());
+				os.close();
+
+			} else {
+
+				String response = "501 Not implemented";
+				t.sendResponseHeaders(501, response.length());
+				OutputStream os = t.getResponseBody();
+				os.write(response.getBytes());
+				os.close();
+			}
+		}
+	}
+```
