@@ -4,7 +4,4 @@ Esta aplicación levanta un servidor que realiza las siguientes funciones:
 - Listado de cadenas almacenadas.- Para ello utiliza la clase ---
 - Vaciado de fichero.- Para ello utiliza la clase ---
 
-[[toc]]
-[[f>toc]] - Tabla de contenidos flotante a la derecha
-[[f<toc]] - Tabla de contenidos flotante a la izquierda
 
