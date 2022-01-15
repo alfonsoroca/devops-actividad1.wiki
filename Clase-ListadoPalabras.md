@@ -32,3 +32,14 @@ Método que elimina todo el contenido de ListadoPalabras.
 	}
 ```
 
+#### Método list()
+---
+Método que devuelve todo el contenido de ListadoPalabras.
+```java
+	public String list() {
+		for (String p : lp) {
+			System.out.println("->" + p);
+		}
+		return lp.toString();
+	}
+```
