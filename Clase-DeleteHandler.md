@@ -2,7 +2,7 @@ La clase DeleteHandler se encarga de vaciar el objeto de la clase ListadoPalabra
 
 Esta clase se encarga de manejar las peticiones realizadas al servidor mediante el verbo DELETE. La elección de este verbo obedece a que mediante esta clase se eliminan recursos en el servidor.
 
-La funcionalidad de esta clase se encuentra en el método .clear() de la clase ListadoPalabras.
+La funcionalidad de esta clase se encuentra en el método [.clear()](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-ListadoPalabras#m%C3%A9todo-clear) de la clase ListadoPalabras.
 
 ```java
 private static class DeleteHandler implements HttpHandler {
