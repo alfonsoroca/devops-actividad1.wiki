@@ -3,6 +3,7 @@ La clase ListadoPalabras es un ArrayList que contiene los métodos que dotan de 
 Método addString(String s)
 ---
 Método que añade la cadena que se le pasa como argumento a ListadoPalabras.
+Recibe como párametro la cadena a añadir a ListadoPalabras.
 ```java
 	public void addString(String s) {
 		lp.add(s);
