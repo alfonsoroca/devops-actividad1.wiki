@@ -1,6 +1,6 @@
 Esta aplicación levanta un servidor que realiza las funciones requeridas en la actividad a través de diferentes endpoints.
 
-Además de los enpoints, existe un objeto ListadoPalabras que se encarga del almacenamiento y funcionalidad de todas las operaciones relacionadas con las cadenas.
+La operativa de los enpoints se realiza a través de los métodos de la clase ListadoPalabras que se encarga del almacenamiento y funcionalidad de todas las operaciones relacionadas con las cadenas.
 
 Cada uno de los distintos endpoints se encuentran configurados en una clase diferente.
 
