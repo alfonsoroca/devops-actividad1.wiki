@@ -6,7 +6,7 @@ Cada uno de los distintos endpoints se encuentran configurados en una clase dife
 
 Clase Server
 ---
-Las características e inicialización del servidor se realiza a través de la clase [Server]
+Las características e inicialización del servidor se realiza a través de la clase [Server](https://github.com/alfonsoroca/devops-actividad1/wiki/Server)
 
 Clase PostHandler
 ---
