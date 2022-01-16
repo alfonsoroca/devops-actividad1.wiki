@@ -4,7 +4,7 @@ Además de los enpoints, existe un objeto ListadoPalabras que se encarga del alm
 
 Cada uno de los distintos endpoints se encuentran configurados en una clase diferente.
 
-[Clase PostHandler] (https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-PostHandler)
+Clase PostHandler
 ---
 El almacenamiento y persistencia en fichero se realiza a través de la clase [PostHandler](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-PostHandler)
 
