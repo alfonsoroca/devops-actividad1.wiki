@@ -22,4 +22,4 @@ El vaciado del contenido del fichero se realiza mediante la clase [DeleteHandler
 
 Clase ListadoPalabras
 ---
-La operativa relacionada con las cadenas se encuentra codificada en [ListadoPalabras](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-ListadoPalabra)
+La operativa relacionada con las cadenas se encuentra codificada en [ListadoPalabras](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-ListadoPalabras)
