@@ -1,6 +1,6 @@
 Esta aplicación levanta un servidor que escucha a través del puerto 12345 realizando las funciones requeridas en la actividad a través de diferentes endpoints.
 
-El servidor se levanta a través de la clase Server que crea los distintos endpoints que configuran la funcionalidad de la aplicación a través de los métodos de la clase ListadoPalabras que se encarga de la realizar todas las operaciones relacionadas con las cadenas.
+El servidor se levanta a mediante la clase Server que crea los distintos endpoints que configuran la funcionalidad de la aplicación a través de los métodos de la clase ListadoPalabras que se encarga de la realizar todas las operaciones relacionadas con las cadenas.
 
 Cada uno de los distintos endpoints se encuentran configurados en una clase diferente.
 
