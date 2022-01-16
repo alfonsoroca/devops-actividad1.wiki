@@ -6,6 +6,8 @@ Esta clase se encarga de manejar las peticiones realizadas al servidor mediante 
 
 Previamente a la incorporación de las cadenas al objeto y realizar la persistencia, se eliminan todos los acentos de las palabras para su normalización.
 
+La funcionalidad de esta clase se encuentra en el método [.addString(String s)](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-ListadoPalabras#m%C3%A9todo-addstringstring-s) de la clase ListadoPalabras.
+
 ```java
 private static class PostHandler implements HttpHandler {
 
