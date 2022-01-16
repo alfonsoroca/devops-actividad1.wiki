@@ -2,18 +2,18 @@ Esta aplicación levanta un servidor que realiza las funciones requeridas en la 
 
 Cada uno de los distintos endpoints se encuentran configurados en una clase diferente.
 
-### Clase PostHandler
+Clase PostHandler
 ---
 El almacenamiento y persistencia en fichero se realiza a través de la clase [PostHandler](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-PostHandler)
 
-### Clase GetHandler
+Clase GetHandler
 ---
 La búsqueda de cadenas se realiza a través de la clase [GetHandler](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-GetHandler)
 
-### Clase ListHandler
+Clase ListHandler
 ---
 Si se quiere obtener todo el contenido del fichero se utiliza la clase [ListHandler](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-ListHandler)
 
-### Clase DeleteHandler
+Clase DeleteHandler
+---
 El vaciado del contenido del fichero se realiza mediante la clase [DeleteHandler](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-DeleteHandler)
-
