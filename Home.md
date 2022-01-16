@@ -4,6 +4,10 @@ El servidor se levanta a través de la clase Server que crea los distintos endpo
 
 Cada uno de los distintos endpoints se encuentran configurados en una clase diferente.
 
+Clase Server
+---
+Las características e inicialización del servidor se realiza a través de la clase [Server]
+
 Clase PostHandler
 ---
 El almacenamiento y persistencia en fichero se realiza a través de la clase [PostHandler](https://github.com/alfonsoroca/devops-actividad1/wiki/Clase-PostHandler)
