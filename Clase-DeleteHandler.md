@@ -51,3 +51,5 @@ private static class DeleteHandler implements HttpHandler {
 		}
 	}
 ```
+Ejemplo:
+![Delete](https://github.com/alfonsoroca/devops-actividad1/blob/185c73db1da621f089aee9654339198017f3ecfd/HttpServer/images/vaciar-delete.png)
