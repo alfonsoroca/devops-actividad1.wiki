@@ -60,4 +60,4 @@ private static class PostHandler implements HttpHandler {
 	}
 ```
 Ejemplo:
-![Ejecución POST](HttpServer/images/almacena-get.png)
+![Post](https://github.com/alfonsoroca/devops-actividad1/blob/185c73db1da621f089aee9654339198017f3ecfd/HttpServer/images/almacena-post.png)
